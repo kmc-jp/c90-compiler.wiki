@@ -189,3 +189,8 @@
 - initializer-list:
     - initializer
     - initializer-list `,` initializer
+
+## 6.4 Constant expression
+
+- constant-expression:
+    - conditional-expression
