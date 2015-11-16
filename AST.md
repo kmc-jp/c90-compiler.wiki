@@ -194,3 +194,148 @@
 
 - constant-expression:
     - conditional-expression
+
+## 6.3 Expressions
+
+### 6.3.1 Primary expression
+
+- primary-expression:
+    - identifier
+    - constant
+    - string-literal
+   - `(` expression `)`
+
+
+### 6.3.2 Postfix operators
+
+- postfix-expression:
+    - primary-expression
+    - postfix-expression `[` expression `]`
+    - postfix-expression `(` argument-expression-list[opt] `)`
+    - postfix-expression `.` identifier
+    - postfix-expression `->` identifier
+    - postfix-expression `++`
+    - postfix-expression `--`
+- argument-expression-list:
+    - assignment-expression
+    - argument-expression-list `,` assignment-expression
+
+### 6.3.3 Unary operators
+
+- unary-expression:
+    - postfix-expression
+    - `++` unary-expression
+    - `--` unary-expression
+    - unary-operator cast-expression
+    - `sizeof` unary-expression
+    - `sizeof` `(` type-name `)`
+- unary-operator:
+    - `&`
+    - `*`
+    - `+`
+    - `~`
+    - `!`
+
+### 6.3.4 Cast operators
+
+- cast-expression:
+    - unary-expression
+    - `(` type-name `)` cast-expression
+
+### 6.3.5 Multiplicative operators
+
+- multiplicative-expression:
+    - cast-expression
+    - multiplicative-expression `*` cast-expression
+    - multiplicative-expression `/` cast-expression
+    - multiplicative-expression `%` cast-expression
+
+### 6.3.6 Additive operators
+
+- additive-expression:
+    - multiplicative-expression
+    - additive-expression `+` multiplicative-expression
+    - additive-expression `-` multiplicative-expression
+
+### 6.3.7 Bitwise shift operators
+
+- shift-expression:
+    - additive-expression
+    - shift-expression `<<` additive-expression
+    - shift-expression `>>` additive-expression
+
+### 6.3.8 Relational operators
+
+- relational-expression:
+    - shift-expression
+    - relational-expression `<` shift-expression
+    - relational-expression `>` shift-expression
+    - relational-expression `<=` shift-expression
+    - relational-expression `>=` shift-expression
+
+### 6.3.9 Equality operators
+
+- equality-expression:
+    - relational-expression
+    - equality-expression `==` relational-expression
+    - equality-expression `!=` relational-expression
+
+### 6.3.10 Bitwise AND operator
+
+- AND-expression:
+    - equality-expression
+    - AND-expression `&` equality-expression
+
+### 6.3.11 Bitwise exclusive OR operator
+
+- exclusive-OR-expression:
+    - AND-expression
+    - exclusive-OR-expression `^` AND-expression
+
+### 6.3.12 Bitwise inclusive OR operator
+
+- inclusive-OR-expression:
+    - exclusive-OR-expression
+    - inclusive-OR-expression `|` exclusive-OR-expression
+
+### 6.3.13 Logical AND operator
+
+- logical-AND-expression:
+    - inclusive-OR-expression
+    - logical-AND-expression `&&` inclusive-OR-expression
+
+### 6.3.14 Logical OR operator
+
+- logical-OR-expression:
+    - logical-AND-expression
+    - logical-OR-expression `||` logical-AND-expression
+
+### 6.3.15 Conditional operator
+
+- conditional-expression:
+    - logical-OR-expression
+    - logical-OR-expression `?` expression `:` conditional-expression
+
+### 6.3.16 Assignment operators
+
+- assignment-expression:
+    - conditional-expression
+    - unary-expression assignment-operator assignment-expression
+- assignment-operator:
+    - `=`
+    - `*=`
+    - `/=`
+    - `%=`
+    - `+=`
+    - `-=`
+    - `<<=`
+    - `>>=`
+    - `&=`
+    - `^=`
+    - `|=`
+
+### 6.3.17 Comma operator
+
+- expression:
+    - assignment-expression
+    - expression, assignment-expression
