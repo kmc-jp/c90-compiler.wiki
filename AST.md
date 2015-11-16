@@ -23,14 +23,14 @@
     - iteration-statement
     - jump-statement
 
-## 6.6.1 Labeled statements
+### 6.6.1 Labeled statements
 
 - labeled-statement:
     - identifier `:` statement
     - `case` constant-expression `:` statement
     - `default` `:` statement
 
-## 6.6.2 Compound statement, or block
+### 6.6.2 Compound statement, or block
 
 - compound-statement:
     - `{` declaration-list[opt] statement-list[opt] `}`
