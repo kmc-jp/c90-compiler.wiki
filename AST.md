@@ -67,3 +67,97 @@
     - `continue` `;`
     - `break` `;`
     - `return` expression[opt] `;`
+
+## 6.5 Declarations
+
+- declaration:
+    - declaration-specifiers init-declarator-list[opt] `;`
+- declaration-specifiers:
+    - storage-class-specifier declaration-specifiers[opt]
+    - type-specifier declaration-specifiers[opt]
+    - type-qualifier declaration-specifiers[opt]
+- init-declarator-list:
+    - init-declarator
+    - init-declarator-list, init-declarator
+- init-declarator:
+    - declarator
+    - declarator `=` initializer
+
+### 6.5.1
+
+- storage-class-specifier:
+    - `typedef`
+    - `extern`
+    - `static`
+    - `auto`
+    - `register`
+
+#### 6.5.2.1
+
+- struct-or-union-specifier:
+    - struct-or-union identifier[opt] `{` struct-declaration-list `}`
+    - struct-or-union identifier
+- struct-or-union:
+    - `struct`
+    - `union`
+- struct-declaration-list:
+    - struct-declaration
+    - struct-declaration-list struct-declaration
+- struct-declaration:
+    - specifier-qualifier-list struct-declarator-list `;`
+- specifier-qualifier-list:
+    - type-specifier specifier-qualifier-list[opt]
+    - type-qualifier specifier-qualifier-list[opt]
+- struct-declarator-list:
+    - struct-declarator
+    - struct-declarator-list `,` struct-declarator
+- struct-declarator:
+    - declarator
+    - declarator[opt] `:` constant-expression
+
+#### 6.5.2.2 Enumeration specifiers
+
+- enum-specifier:
+    - `enum` identifier[opt] `{` enumerator-list `}`
+    - `enum` identifier
+- enumerator-list:
+    - enumerator
+    - enumerator-list `,` enumerator
+- enumerator:
+    - enumeration-constant
+    - enumeration-constant `=` constant-expression
+
+### 6.5.3 Type qualifiers
+
+- type-qualifier:
+    - `const`
+    - `volatile`
+
+### 6.5.4 Declarators
+
+- declarator:
+    - pointer[opt] direct-declarator
+- direct-declarator:
+    - identifier
+    - `{` declarator `}`
+    - direct-declarator `[` constant-expression[opt] `]`
+    - direct-declarator `(` parameter-type-list `)`
+    - direct-declarator `(` identifier-list[opt] `)`
+- pointer:
+    - `*` type-qualifier-list[opt]
+    - `*` type-qualifier-list[opt] pointer
+- type-qualifier-list:
+    - type-qualifier
+    - type-qualifier-list type-qualifier
+- parameter-type-list:
+    - parameter-list
+    - parameter-list `,` `...`
+- parameter-list:
+    - parameter-declaration
+    - parameter-list `,` parameter-declaration
+- parameter-declaration:
+    - declaration-specifiers declarator
+    - declaration-specifiers abstract-declarator[opt]
+- identifier-list:
+    - identifier
+    - identifier-list `,` identifier
