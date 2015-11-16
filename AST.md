@@ -161,3 +161,31 @@
 - identifier-list:
     - identifier
     - identifier-list `,` identifier
+
+### 6.5.5 Types names
+
+- type-name:
+    - specifier-qualifier-list abstract-declarator[opt]
+- abstract-declarator:
+    - pointer
+    - pointer[opt] direct-subabstract-declarator
+- direct-abstract-declarator:
+    - `(` abstract-declarator `)`
+    - direct-abstract-declarator[opt] `[` constant-expression `]`
+    - direct-abstract-declarator[opt] `[` parameter-type-list `]`
+
+### 6.5.6 Type definitions
+
+- typedef-name:
+    - identifier
+
+### 6.5.7 Initialization
+
+- initializer:
+    - assignment-expression
+    - `{` initilizer `}`
+    - `{` initializer-list `,` `}`
+
+- initializer-list:
+    - initializer
+    - initializer-list `,` initializer
