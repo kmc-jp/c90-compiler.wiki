@@ -141,7 +141,7 @@
 
 - expression:
     - assignment-expression
-    - expression, assignment-expression
+    - expression `,` assignment-expression
 
 ## 6.4 Constant expression
 
@@ -158,7 +158,7 @@
     - type-qualifier declaration-specifiers[opt]
 - init-declarator-list:
     - init-declarator
-    - init-declarator-list, init-declarator
+    - init-declarator-list `,` init-declarator
 - init-declarator:
     - declarator
     - declarator `=` initializer
