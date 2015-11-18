@@ -163,7 +163,7 @@
     - declarator
     - declarator `=` initializer
 
-### 6.5.1
+### 6.5.1 Storage-class specifiers
 
 - storage-class-specifier:
     - `typedef`
@@ -172,7 +172,7 @@
     - `auto`
     - `register`
 
-#### 6.5.2.1
+#### 6.5.2.1 Structure and union specifiers
 
 - struct-or-union-specifier:
     - struct-or-union identifier[opt] `{` struct-declaration-list `}`
