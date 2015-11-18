@@ -172,6 +172,22 @@
     - `auto`
     - `register`
 
+### 6.5.2 Type specifiers
+
+- type-specifier:
+	- `void`
+	- `char`
+	- `short`
+	- `int`
+	- `long`
+	- `float`
+	- `double`
+	- `signed`
+	- `unsigned`
+	- struct-or-union-specifier
+	- enum-specifier
+	- typedef-name
+
 #### 6.5.2.1 Structure and union specifiers
 
 - struct-or-union-specifier:
