@@ -8,7 +8,6 @@
     - string-literal
    - `(` expression `)`
 
-
 ### 6.3.2 Postfix operators
 
 - postfix-expression:
