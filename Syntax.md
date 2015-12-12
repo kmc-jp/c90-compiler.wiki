@@ -23,6 +23,11 @@
 - integer-constant:
     - INTEGER_CONSTANT
 
+#### 6.1.3.3 Enumeration constants
+
+- enumeration-constant:
+    - identifier
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
