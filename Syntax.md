@@ -28,6 +28,11 @@
 - enumeration-constant:
     - identifier
 
+#### 6.1.3.4 Character constants
+
+- character-constant:
+    - CHARACTER_CONSTANT
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
