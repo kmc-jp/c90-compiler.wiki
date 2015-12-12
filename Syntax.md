@@ -1,3 +1,10 @@
+## 6.1 Lexical elements
+
+### 6.1.2 Identifiers
+
+- identifier:
+    - IDENTIFIER
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
