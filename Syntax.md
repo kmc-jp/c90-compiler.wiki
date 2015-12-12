@@ -13,6 +13,11 @@
     - enumeration-constant
     - character-constant
 
+#### 6.1.3.1 Floating constants
+
+- floating-constant:
+    - FLOATING_CONSTANT
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
