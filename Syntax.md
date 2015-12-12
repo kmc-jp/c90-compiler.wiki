@@ -5,6 +5,14 @@
 - identifier:
     - IDENTIFIER
 
+### 6.1.3 Constants
+
+- constant:
+    - floating-constant
+    - integer-constant
+    - enumeration-constant
+    - character-constant
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
