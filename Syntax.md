@@ -33,6 +33,11 @@
 - character-constant:
     - CHARACTER_CONSTANT
 
+### 6.1.4 String literals
+
+- string-literal:
+    - STRING_LITERAL
+
 ## 6.3 Expressions
 
 ### 6.3.1 Primary expression
