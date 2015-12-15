@@ -303,7 +303,7 @@
     - specifier-qualifier-list abstract-declarator[opt]
 - abstract-declarator:
     - pointer
-    - pointer[opt] direct-subabstract-declarator
+    - pointer[opt] direct-abstract-declarator
 - direct-abstract-declarator:
     - `(` abstract-declarator `)`
     - direct-abstract-declarator[opt] `[` constant-expression `]`
@@ -318,7 +318,7 @@
 
 - initializer:
     - assignment-expression
-    - `{` initilizer `}`
+    - `{` initializer `}`
     - `{` initializer-list `,` `}`
 
 - initializer-list:
