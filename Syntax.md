@@ -308,7 +308,7 @@
 - direct-abstract-declarator:
     - `(` abstract-declarator `)`
     - direct-abstract-declarator[opt] `[` constant-expression `]`
-    - direct-abstract-declarator[opt] `[` parameter-type-list `]`
+    - direct-abstract-declarator[opt] `(` parameter-type-list `)`
 
 ### 6.5.6 Type definitions
 
