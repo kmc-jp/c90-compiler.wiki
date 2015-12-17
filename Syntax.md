@@ -275,7 +275,7 @@
     - pointer[opt] direct-declarator
 - direct-declarator:
     - identifier
-    - `{` declarator `}`
+    - `(` declarator `)`
     - direct-declarator `[` constant-expression[opt] `]`
     - direct-declarator `(` parameter-type-list `)`
     - direct-declarator `(` identifier-list[opt] `)`
