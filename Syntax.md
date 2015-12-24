@@ -46,7 +46,7 @@
     - identifier
     - constant
     - string-literal
-   - `(` expression `)`
+    - `(` expression `)`
 
 ### 6.3.2 Postfix operators
 
