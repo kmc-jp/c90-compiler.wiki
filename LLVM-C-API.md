@@ -12,4 +12,6 @@ LLVMTypeRef int_type = LLVMInt32Type();
 で作れる(第一引数が戻り値の型、第二引数が引数の型のリスト、第三引数が引数の数、第四引数は可変長かどうか（？）)
 複合型とかの他の型についても多分http://llvm.org/doxygen/group__LLVMCCoreType.htmlの各Modulesを眺めるとわかりそう
 
-BasicBlocksとかBuilderとかちゃんと見る前に眠くなってしまった
+BasicBlock: 条件分岐とかループとかジャンプのない一直線のプログラム(関数呼び出しはジャンプに入るのだろうか？）
+
+Builder: あとでかく
