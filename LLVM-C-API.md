@@ -46,3 +46,11 @@
   - Basic Block 中のどこに命令を挿入するかを表すポインタでしかないようなので、全体で1つあれば十分そう。
 - [`LLVMCreateBuilder`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#gaceec9933fd90a94ea5ebb40eedf6136d) で作って
   [`LLVMDisposeBuilder`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#ga6a5d81384ff5da713e7bc5461924ed87)で破棄する。
+
+## Setting Builder Position
+- [`LLVMPositionBuilderAtEnd`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#gafa58ecb369fc661ff7e58c19c46053f0)
+  - Basic Block の末尾に Instruction Builder をセットする。
+    以降の Instruction Builder への操作はここで指定した Basic Block の末尾に追加されていく。
+- [`LLVMPositionBuilderBefore`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#gaed4e5d25ea3f3a3554f3bc4a4e22155a)
+  - 指定した命令の直前に Instruction Builder をセットする。
+    以降の Instruction Builder への操作はここで指定した命令の直前に追加されていく。
