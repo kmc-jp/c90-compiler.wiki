@@ -29,6 +29,12 @@
 - [Other Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeOther.html)
   - ボイド型、ラベル型など
 
-BasicBlock: 条件分岐とかループとかジャンプのない一直線のプログラム（関数呼び出しはジャンプには入らない（LLVMBuildCallで命令追加できる）)
+# [Basic Block](http://llvm.org/docs/doxygen/html/group__LLVMCCoreValueBasicBlock.html)
+## LLVMBasicBlockRef
+- 条件分岐とかループとかジャンプのない一直線の命令列を表す。
+  - 関数呼び出しはジャンプには入らない。
+    - [`LLVMBuildCall`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#ga2eaa41a9101a4eec7654c437574ed7ae) で命令追加できる。
+  - 任意の Basic Block は関数に属する。
+- Basic Block には Instruction Builder を用いて命令を追加する。
 
 Builder: 指定した場所に命令を追加する
