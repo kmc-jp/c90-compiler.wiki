@@ -1,6 +1,10 @@
-LLVMModuleRef: なんか全部を統括するやつ（という認識）。最初にLLVMModuleCreateWithNameを適当な名前で呼ぶことでオブジェクトを生成して、それ以後これを引き回す。
-
-    LLVMModuleRef LLVMModuleCreateWithName (const char *ModuleID)
+# [Module](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html)
+## LLVMModuleRef
+- LLVMモジュール全体の情報を管理する。
+  - LLVMが管理するグローバル変数・関数やシンボルテーブルの情報を含む。
+- LLVMを使うときはまず最初にこのオブジェクトが必要。
+- [LLVMModuleCreateWithName](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga8cf6711b9359fb55d081bfc5e664370c) で作って
+  [LLVMDisposeModule](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga4acadb366d5ff0405371508ca741a5bf) で破棄する。
 
 LLVMTypeRef: 型情報を持つ。32bit int型なら
 LLVMTypeRef int_type = LLVMInt32Type();
