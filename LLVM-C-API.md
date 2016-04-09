@@ -6,15 +6,28 @@
 - [LLVMModuleCreateWithName](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga8cf6711b9359fb55d081bfc5e664370c) で作って
   [LLVMDisposeModule](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga4acadb366d5ff0405371508ca741a5bf) で破棄する。
 
-LLVMTypeRef: 型情報を持つ。32bit int型なら
-LLVMTypeRef int_type = LLVMInt32Type();
-と得られる（基本的な方は同様）
-関数の型は
-
-    LLVMTypeRef LLVMFunctionType (LLVMTypeRef ReturnType, LLVMTypeRef *ParamTypes, unsigned ParamCount, LLVMBool IsVarArg)
-
-で作れる(第一引数が戻り値の型、第二引数が引数の型のリスト、第三引数が引数の数、第四引数は可変長かどうか（？）)
-複合型とかの他の型についても多分http://llvm.org/doxygen/group__LLVMCCoreType.htmlの各Modulesを眺めるとわかりそう
+# [Type](http://llvm.org/docs/doxygen/html/group__LLVMCCoreType.html)
+## LLVMTypeRef
+- 型情報を持つ。
+- [Integer Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeInt.html)
+  - 整数型
+    - 型ではサイズだけを規定し、 `signed` / `unsigned` は演算時に指定する。
+- [Floating Point Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeFloat.html)
+  - 浮動小数点数型
+- [Function Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeFunction.html)
+  - 関数型
+    - `IsVarArg` は可変長かどうかを表す。
+- [Structure Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeStruct.html)
+  - 構造体型
+    - `Packed` はパディングのないアラインメントが `1` の構造体。
+- [Sequential Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeSequential.html)
+  - 配列型
+  - ポインタ型
+    - `AddressSpace` は基本 `0` 。
+  - ベクトル型
+    - SIMDとかするやつ。
+- [Other Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeOther.html)
+  - ボイド型、ラベル型など
 
 BasicBlock: 条件分岐とかループとかジャンプのない一直線のプログラム（関数呼び出しはジャンプには入らない（LLVMBuildCallで命令追加できる）)
 
