@@ -36,5 +36,6 @@
     - [`LLVMBuildCall`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#ga2eaa41a9101a4eec7654c437574ed7ae) で命令追加できる。
   - 任意の Basic Block は関数に属する。
 - Basic Block には Instruction Builder を用いて命令を追加する。
+- `LLVMValueRef` と型の互換性がある。
 
 Builder: 指定した場所に命令を追加する
