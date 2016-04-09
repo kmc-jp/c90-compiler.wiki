@@ -38,4 +38,9 @@
 - Basic Block には Instruction Builder を用いて命令を追加する。
 - `LLVMValueRef` と型の互換性がある。
 
-Builder: 指定した場所に命令を追加する
+# [Instruction Builders](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html)
+## `LLVMBuilderRef`
+- Basic Block に命令を追加する Builder を表す。
+  - Basic Block 中のどこに命令を挿入するかを表すポインタでしかないようなので、全体で1つあれば十分そう。
+- [`LLVMCreateBuilder`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#gaceec9933fd90a94ea5ebb40eedf6136d) で作って
+  [`LLVMDisposeBuilder`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html#ga6a5d81384ff5da713e7bc5461924ed87)で破棄する。
