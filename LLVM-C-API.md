@@ -37,6 +37,8 @@
   - 任意の Basic Block は関数に属する。
 - Basic Block には Instruction Builder を用いて命令を追加する。
 - `LLVMValueRef` と型の互換性がある。
+  - [`LLVMBasicBlockAsValue`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreValueBasicBlock.html#ga444a4024b92a990e9ab311c336e74633) と
+    [`LLVMValueAsBasicBlock`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreValueBasicBlock.html#ga339307355e5bb84d6a110139dada75c9) で相互変換できる。
 
 # [Instruction Builders](http://llvm.org/docs/doxygen/html/group__LLVMCCoreInstructionBuilder.html)
 ## `LLVMBuilderRef`
