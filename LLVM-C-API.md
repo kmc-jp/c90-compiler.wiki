@@ -1,8 +1,9 @@
 # APIの内容の調べ方
-1. そのAPIのソースコード上での定義を見に行く。
-2. 実装で使われているLLVMの(C++の)APIの名前で再度検索する。
-3. LLVM C++ APIの方は比較的ドキュメントが充実してるので、説明を読む。
-4. 適宜 [LLVM Language Reference Manual](http://llvm.org/docs/LangRef.html) の当該項目を参考にする。
+1. [LLVM-C Document](http://llvm.org/docs/doxygen/html/group__LLVMC.html) に行く。
+2. そのAPIのソースコード上での定義を見に行く。
+3. 実装で使われているLLVMの(C++の)APIの名前で再度検索する。
+4. LLVM C++ APIの方は比較的ドキュメントが充実してるので、説明を読む。
+5. 適宜 [LLVM Language Reference Manual](http://llvm.org/docs/LangRef.html) の当該項目を参考にする。
 
 # [Module](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html)
 ## `LLVMModuleRef`
