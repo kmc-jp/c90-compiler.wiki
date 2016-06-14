@@ -13,6 +13,12 @@
 - [`LLVMModuleCreateWithName`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga8cf6711b9359fb55d081bfc5e664370c) で作って
   [`LLVMDisposeModule`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga4acadb366d5ff0405371508ca741a5bf) で破棄する。
 
+## Register Functions
+- [`LLVMAddFunction`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga12f35adec814eb1d3e9a2090b14f74f5)
+  - モジュールに関数を登録する。
+- [`LLVMGetNamedFunction`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#gac230af72a200c4fce34d0b53134569cd)
+  - モジュールに登録された関数を名前で検索する。
+
 # [Type](http://llvm.org/docs/doxygen/html/group__LLVMCCoreType.html)
 ## `LLVMTypeRef`
 - 型情報を持つ。
