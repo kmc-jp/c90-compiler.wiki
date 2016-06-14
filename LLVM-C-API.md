@@ -16,7 +16,7 @@
 ## Register Functions
 - [`LLVMAddFunction`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#ga12f35adec814eb1d3e9a2090b14f74f5)
   - モジュールに関数を登録する。
-  - [`ExternalLinkage`](http://llvm.org/docs/doxygen/html/classllvm_1_1GlobalValue.html#aedfa75f0c85c4aa85b257f066fbea57c) で登録されるので注意。C APIにおいては、リンケージの自由はない。
+  - [`ExternalLinkage`](http://llvm.org/docs/doxygen/html/classllvm_1_1GlobalValue.html#aedfa75f0c85c4aa85b257f066fbea57c) で登録されるので注意。適宜 [`LLVMSetLinkage`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreValueConstantGlobals.html#gad232c5aeae9948d477420a41cc8f696b) する必要があるかもしれない。
 - [`LLVMGetNamedFunction`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreModule.html#gac230af72a200c4fce34d0b53134569cd)
   - モジュールに登録された関数を名前で検索する。
 
