@@ -38,6 +38,7 @@
   - 配列型
   - ポインタ型
     - `AddressSpace` は基本 `0` 。
+    - `void *` はないので `i8 *` で代用する。
   - ベクトル型
     - SIMDとかするやつ。
 - [Other Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeOther.html)
