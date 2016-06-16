@@ -34,6 +34,9 @@
 - [Structure Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeStruct.html)
   - 構造体型
     - `Packed` はパディングのないアラインメントが `1` の構造体。
+    - 前方宣言で用いられるような、まだ定義されていない宣言のみの構造体を opaque であると言う。
+      - opaque 構造体は [`LLVMStructCreateNamed`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeStruct.html#gaf3bed4d4b79664d613acf8b9dbfbccb7) で作る。
+        実体が欲しくなったら [`LLVMStructSetBody`](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeStruct.html#ga0969f946bdec1ddb160530e12097da3e) で設定する。
 - [Sequential Types](http://llvm.org/docs/doxygen/html/group__LLVMCCoreTypeSequential.html)
   - 配列型
   - ポインタ型
